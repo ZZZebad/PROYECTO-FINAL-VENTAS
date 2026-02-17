@@ -1,4 +1,4 @@
-# Sistema de Análisis de Ventas - Megamedia 📊
+# Sistema de Análisis de Ventas  📊
 
 Este proyecto es una herramienta de ingeniería desarrollada en Python para la automatización del procesamiento de datos de ventas. El objetivo es transformar datos brutos en reportes estructurados listos para la toma de decisiones.
 
